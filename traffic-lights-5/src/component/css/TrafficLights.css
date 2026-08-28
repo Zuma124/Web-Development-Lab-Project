@@ -1,0 +1,15 @@
+.TlCont {
+    display: flex;
+    background-color: #1a1a1a;
+    padding: 40px;
+    border-radius: 50px;
+    border: 1px solid #333;
+}
+
+.vertical {
+    flex-direction: column;
+}
+
+.horizontal {
+    flex-direction: row;
+}

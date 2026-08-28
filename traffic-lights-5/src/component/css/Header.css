@@ -1,0 +1,26 @@
+.mainH{
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-bottom: 2px solid #333333;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.mainH nav{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.mainH a{
+    color: #646cff;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.mainH a:hover{
+    color: #333333;
+}

@@ -1,0 +1,47 @@
+{
+  "lights": [
+    {
+      "id": "1",
+      "color": "#ff0000",
+      "description": "red",
+      "type": "vertical",
+      "count": 12
+    },
+    {
+      "id": "2",
+      "color": "#ffcc00",
+      "description": "yellow",
+      "type": "vertical",
+      "count": 13
+    },
+    {
+      "id": "3",
+      "color": "#4cd964",
+      "description": "green",
+      "type": "vertical",
+      "count": 11
+    },
+    {
+      "id": "4",
+      "color": "#ff0000",
+      "description": "red",
+      "type": "horizontal",
+      "count": 11
+    },
+    {
+      "id": "5",
+      "color": "#ffcc00",
+      "description": "yellow",
+      "type": "horizontal",
+      "count": 9
+    },
+    {
+      "id": "6",
+      "color": "#4cd964",
+      "description": "green",
+      "type": "horizontal",
+      "count": 7
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

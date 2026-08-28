@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "color": "#ff0000",
+    "description": "red",
+    "count": 0
+  },
+  {
+    "id": 2,
+    "color": "#ffcc00",
+    "description": "yellow",
+    "count": 0
+  },
+  {
+    "id": 3,
+    "color": "#4cd964",
+    "description": "green",
+    "count": 0
+  }
+]
